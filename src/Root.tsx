@@ -1,6 +1,7 @@
 import "./index.css";
 import { Composition } from "remotion";
 import { IntroVideo } from "./IntroVideo";
+import { CasaDoOleoPanther } from "./CasaDoOleoPanther";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -17,6 +18,15 @@ export const RemotionRoot: React.FC = () => {
           subtitle: "Seu próximo carro está aqui",
           accentColor: "#e63946",
         }}
+      />
+      <Composition
+        id="CasaDoOleoPanther"
+        component={CasaDoOleoPanther}
+        durationInFrames={895}
+        width={1080}
+        height={1920}
+        fps={30}
+        defaultProps={{}}
       />
     </>
   );
